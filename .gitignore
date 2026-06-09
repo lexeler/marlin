@@ -1,0 +1,12 @@
+*.mp4
+*.wav
+*.mp3
+_frames/
+_gf/
+_lf/
+_tlf/
+venv/
+__pycache__/
+*.txt
+.git/
+*.pyc
